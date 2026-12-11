@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lamha-ladies-salon.vercel.app/sitemap.xml
